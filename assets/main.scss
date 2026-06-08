@@ -286,6 +286,30 @@ table {
   }
 }
 
+.footer-col-1 {
+  width: -webkit-calc(50% - (30px / 2));
+  width: calc(50% - (30px / 2));
+}
+
+.footer-col-2 {
+  width: -webkit-calc(50% - (30px / 2));
+  width: calc(50% - (30px / 2));
+}
+
+.footer-col-2 p {
+  display: inline;
+}
+
+.footer-col-2 .social-media-list {
+  display: inline;
+  margin-left: 5px;
+}
+
+.footer-col-2 .social-media-list li {
+  display: inline;
+  padding: 0;
+}
+
 .theme-toggle-btn {
   background: none;
   border: 1px solid var(--grey-color-light);
