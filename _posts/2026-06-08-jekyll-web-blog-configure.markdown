@@ -7,8 +7,6 @@ catagories: jekyll update
 
 The current project is to configure [Jekyll web][jekyll-web] for my purposes.  The configuration done so far was to add a light or dark mode toggle button in the header and simplify the footer so there is basic contact information.
 
-Considerations for future edits are modifying the `about.markdown` page.  I think a simple resume might be in order or maybe a list of personal interests.
-
-I would also like to add some write ups on old projects.  eg. avr-clock, octave-planets, etc.
+Now that the configuration of the website slash blog is done, I would like to add some write ups on old projects.  These are all pretty dated, but I would like to have a write up on avr-clock, octave-planets, and fitbit-planets.
 
 [jekyll-web]: https://jekyllrb.com
