@@ -36,11 +36,11 @@ We're going to explore **Aspect Ratios between 28 and 31** using a hole size of 
 
 3. Draw a pencil line lengthwise on opposite sides of the pipe for radial hole placement.  This is greatly helped by placing the tube in a section of 3/4" angle iron (either iron or aluminum or make something out of wood.)--tubes like this are hard to wrestle down and hold steady.
 
-4. Measure the holes and drill.  An example follows using 10mm holes for a 543 mm shkuhachi.  The holes we're making will be 29/64" which is approximately 11mm and the length will likely be longer than 543mm.
-
-![Measuring holes example]({{ site.baseurl }}/assets/images/shakuhachi/measuring_holes.png)
+4. Measure the holes and drill.  An example follows the steps using 10mm holes for a 543 mm shkuhachi.  The holes we're making will be 29/64" which is approximately 11mm and the length will likely be longer than 543mm.
 
 5. Chamfer the inner edges of the holes and both ends of the tube.  I use the edge of a half-round needle file as PVC is easier to scrape and cut than file.
+
+![Measuring holes example]({{ site.baseurl }}/assets/images/shakuhachi/measuring_holes.png)
 
 Using the factors will make the flute play in tune with itself.  Should you also want your flute in tune with other instruments use the right most four columns.  The C flute's Aspect Ratio is a little above 28 -- B is close to 30.  *Aspect Ratio probably has a greater effect on tone quality than any other single factor.*  **Making tubes with Aspect Ratios of 28, 29, 30 and 31 will give you a very clear picture of Aspect Ratio and the Shakuhachi.**  Another important element is how easily a shak will play the higher registers.  Notice the difference in jumping around to the second octave with a 560 and 680mm tube.  High aspect ratio make the upper reigsters much more available--low Aspect Ratio is generally considered the better sound.  Go figure.
 
