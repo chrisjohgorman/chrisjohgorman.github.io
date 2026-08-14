@@ -6,7 +6,7 @@ permalink: /about/
 
 Here is a small bit on me.  Who I am and what I enjoy doing.  
 
-I live in Ottawa, Ontario, Canada and graduated in 1999 from [Carleton University][carleton-url] with a Bachelor's Degree in Computer Mathematics.  Shortly after school I went to work and got sick and had to quit working full time.  Since then, and when I have felt well, I have worked for [Elections Canada] [elections-url] as a Deputy Returning Officer and a Poll Clerk and as a Census Enumerator for [Statistics Canada][statscan-url].  These days my primary job is to act as a caregiver for my mom.  When I am not working as a caregiver, I volunteer working on logging and fixing small bugs for open source projects such as [GNURadio][gnuradio-url]. 
+I live in Ottawa, Ontario, Canada and graduated in 1998 from [Carleton University][carleton-url] with a Bachelor's Degree in Computer Mathematics.  Shortly after school I went to work and got sick and had to quit working full time.  Since then, and when I have felt well, I have worked for [Elections Canada] [elections-url] as a Deputy Returning Officer and a Poll Clerk and as a Census Enumerator for [Statistics Canada][statscan-url].  These days my primary job is to act as a caregiver for my mom.  When I am not working as a caregiver, I volunteer working on logging and fixing small bugs for open source projects such as [GNURadio][gnuradio-url]. 
 
 I am also interested in Mathematics, specifically Algebra and Calculus.  I enjoy working on calculus and algebra problems from [Paul's Online Notes][paul-dawkins-url].  I also enjoy using computer algebra systems, such as [Maxima][maxima-url], and numerical computation tools like [Octave][octave-url] to visualize the Mathematics.
 
