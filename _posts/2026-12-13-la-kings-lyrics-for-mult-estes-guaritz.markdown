@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Re wording of Mult Estes Guaritz for the La Kings"
+title:  "Rewording of Mult Estes Guaritz for the La Kings"
 date:   2026-12-13 08:48:48 -0400
 catagories: jekyll update
 ---
