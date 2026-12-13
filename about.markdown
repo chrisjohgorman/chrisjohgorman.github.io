@@ -13,7 +13,7 @@ I am also interested in Mathematics, specifically Algebra and Calculus.  I enjoy
 Finally for fun I am trying to learn how to fly a Cessna 172 airplane using [X-Plane 12][xplane-url].  I am following [Skip's videos][weh-videos-url] to learn the basics.
 
 [carleton-url]: https://carleton.ca/
-[corel-url]: https://www.core.com/en/
+[corel-url]: https://www.corel.com/en/
 [elections-url]: https://www.elections.ca/
 [statscan-url]: https://census.gc.ca/
 [gnuradio-url]: https://www.gnuradio.org/
