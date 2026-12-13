@@ -7,7 +7,7 @@ catagories: jekyll update
 
 # English Lyrics for Mult Estes Guaritz for the La Kings hockey club.
 
-A link to [Mult Estes Guraritz][mult-estes-guaritz] in spotify for Those
+A link to [Mult Estes Guraritz][mult-estes-guaritz] in spotify for those
 who want to download the song. 
 
 Kings, you are under sure protection, since it is you that God makes
@@ -35,6 +35,7 @@ to the One who was tormented on the Cross for our sake.
 
 Who ever now goes with Coach will never have a fear of hell, for his
 soul will be in Paradise with the angels of our Lord.
+
 God delivered Himself to our Opponents to free us from prison; they
 wounded him in five places, and he suffered death and passion. Now he
 sends word to you that the Ducks and the people of Anaheim, the traitors, 
