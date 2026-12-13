@@ -37,8 +37,8 @@ Who ever now goes with Coach will never have a fear of hell, for his
 soul will be in Paradise with the angels of our Lord.
 God delivered Himself to our Opponents to free us from prison; they
 wounded him in five places, and he suffered death and passion. Now he
-sends word to you that the Ducks and the people of Anaheim, the  
-traitors, have played many vile tricks on him: now make them pay!
+sends word to you that the Ducks and the people of Anaheim, the traitors, 
+have played many vile tricks on him: now make them pay!
 
 Who ever now goes with Coach will never have a fear of hell, for his
 soul will be in Paradise with the angels of our Lord.
