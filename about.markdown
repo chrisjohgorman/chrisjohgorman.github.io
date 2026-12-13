@@ -10,7 +10,7 @@ I live in Ottawa, Ontario, Canada and graduated in 1998 from [Carleton Universit
 
 I am also interested in Mathematics, specifically Algebra and Calculus.  I enjoy working on calculus and algebra problems from [Paul's Online Notes][paul-dawkins-url].  I also enjoy using computer algebra systems, such as [Maxima][maxima-url], and numerical computation tools like [Octave][octave-url] to visualize the Mathematics.
 
-Finally for fun I am trying to learn how to fly a Cessna 172 airplane using [X-Plane 12][xplane-url].  I am following [Skip's videos][weh-videos-url] to learn the basics.
+Finally, for fun I am trying to learn how to fly a Cessna 172 airplane using [X-Plane 12][xplane-url].  I am following [Skip's videos][weh-videos-url] to learn the basics.
 
 [carleton-url]: https://carleton.ca/
 [corel-url]: https://www.corel.com/en/
